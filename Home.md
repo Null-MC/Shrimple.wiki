@@ -2,11 +2,11 @@ Welcome to the Shrimple wiki!
 
 # Settings
 - #### [World](World-Settings)
-- #### [[Materials]]
-- #### [[Block Lighting]]
-- #### [[Volumetric Lighting]]
-- #### [[Shadows]]
-- #### [[Post-Processing]]
+- #### [Materials](Material-Settings)
+- #### [Block Lighting](Block-Lighting-Settings)
+- #### [Volumetric Lighting](Volumetric-Lighting-Settings)
+- #### [Shadows](Shadow-Settings)
+- #### [Post-Processing](Post-Processing-Settings)
 
 # Profiles
 - **Vanilla**  
