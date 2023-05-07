@@ -2,10 +2,10 @@
 The tilt of the sun along it's rotational axis.
 
 ## Wetness
-Causes surfaces to appear wet (darker, more shiny) when wet from rain.
+Causes surfaces to appear wet (darker, more shiny) when wet from rain. Requires [material porosity](Material-Settings#Porosity).
 
 ## Puddles
-Describes how rain affects materials. The amount of puddles on the surface will also depends on it's [Material Porosity](Material-Settings#Porosity).
+Describes how rain affects materials. Amount of puddles depends on the [material porosity](Material-Settings#Porosity).
 - **OFF**: No puddles.
 - **Basic**: Regular puddles will form without rain drop ripples.
 - **Pixel**: Pixelated [32x] puddles will form with pixelated rain drop ripples.
